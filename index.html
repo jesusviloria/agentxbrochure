@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jesús Viloria · Soluciones Digitales</title>
+  <meta name="description" content="Desarrollo sistemas, aplicaciones, automatizaciones e inteligencia artificial para personas y negocios. Cuéntame qué necesitas y diseñemos una solución digital funcional.">
+  <meta name="author" content="Jesús Viloria">
+  <meta name="theme-color" content="#faf9f6">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Jesús Viloria · Soluciones Digitales">
+  <meta property="og:title" content="Jesús Viloria · Soluciones Digitales">
+  <meta property="og:description" content="Sistemas, aplicaciones, automatizaciones e inteligencia artificial para resolver necesidades reales. Solicita una asesoría o demostración gratuita por WhatsApp.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+
+  <!-- Twitter / Social Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jesús Viloria · Soluciones Digitales">
+  <meta name="twitter:description" content="Cuéntame qué necesitas. Diseñemos una solución digital para hacerlo posible.">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido principal</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#inicio" aria-label="Jesús Viloria · Soluciones Digitales, ir al inicio">
+        <span class="brand-mark__badge" aria-hidden="true">JV</span>
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">JESÚS VILORIA</span>
+          <span class="brand-mark__sub">SOLUCIONES DIGITALES</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a class="site-nav__link" href="#servicios">Servicios</a>
+        <a class="site-nav__link" href="#resolver">Qué resolvemos</a>
+        <a class="site-nav__link" href="#proyectos">Proyectos</a>
+        <a class="site-nav__link" href="#proceso">Proceso</a>
+        <a class="site-nav__link" href="#empresas">Empresas</a>
+        <a class="site-nav__link" href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm header-cta-desktop" data-wa="advisory" href="https://wa.me/573016865100">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-3.6-.9-3-1.3-4.9-4.4-5-4.6-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.2.2-.4.4-.2.8.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.2.7-.1l2.1 1c.3.1.5.2.5.4.1.1.1.7-.1 1.4Z"/></svg>
+          <span>Solicitar asesoría</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-toggle__bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+      <a class="mobile-drawer__link" href="#servicios">Servicios <span>01</span></a>
+      <a class="mobile-drawer__link" href="#resolver">Qué podemos resolver <span>02</span></a>
+      <a class="mobile-drawer__link" href="#proyectos">Proyectos desarrollados <span>03</span></a>
+      <a class="mobile-drawer__link" href="#experiencia">Experiencia <span>04</span></a>
+      <a class="mobile-drawer__link" href="#proceso">Cómo trabajamos <span>05</span></a>
+      <a class="mobile-drawer__link" href="#empresas">Empresas y agencias <span>06</span></a>
+      <a class="mobile-drawer__link" href="#contacto">Contacto por WhatsApp <span>07</span></a>
+    </nav>
+    <div class="mobile-drawer__cta">
+      <a class="btn btn--primary" data-wa="advisory" href="https://wa.me/573016865100">Solicitar asesoría</a>
+      <a class="btn btn--secondary" data-wa="demo" href="https://wa.me/573016865100">Quiero una demostración</a>
+    </div>
+  </div>
+
+  <main id="contenido">
+    <!-- ==================================================================
+         SECCIÓN 01 — PORTADA
+         ================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <span class="hero-kicker__dot" aria-hidden="true"></span>
+              <span>Jesús Viloria · Soluciones Digitales</span>
+            </div>
+
+            <h1 class="hero-title">
+              La tecnología correcta puede cambiar la manera en que <span class="hero-title__accent">haces las cosas</span>.
+            </h1>
+
+            <p class="hero-desc">
+              Desarrollo sistemas, aplicaciones, automatizaciones y soluciones inteligentes para ayudar a personas y negocios a simplificar procesos, mejorar su operación y convertir ideas en herramientas funcionales.
+            </p>
+
+            <div class="btn-group hero-actions">
+              <a class="btn btn--primary" data-wa="advisory" href="https://wa.me/573016865100">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-3.6-.9-3-1.3-4.9-4.4-5-4.6-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.2.2-.4.4-.2.8.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.2.7-.1l2.1 1c.3.1.5.2.5.4.1.1.1.7-.1 1.4Z"/></svg>
+                <span>Solicitar asesoría</span>
+              </a>
+              <a class="btn btn--secondary" href="#servicios">
+                <span>Explorar servicios</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-quote">
+              <span class="hero-quote__bar" aria-hidden="true"></span>
+              <p><strong>«Cuéntame qué necesitas. Diseñemos una solución digital para hacerlo posible».</strong><br>Más de 10 años transformando necesidades reales en herramientas digitales funcionales.</p>
+            </div>
+          </div>
+
+          <!-- Multi-device realistic showcase inspired by Reference 1 -->
+          <div class="hero-stage" aria-label="Composición visual de soluciones digitales en dispositivos móviles">
+            <div class="hero-stage__meta">
+              <span class="hero-stage__label">Vista de productos digitales</span>
+              <div class="hero-stage__switcher" role="group" aria-label="Enfocar vista de dispositivo">
+                <button type="button" class="stage-tab" data-stage-focus="left" aria-pressed="false">Asistente IA</button>
+                <button type="button" class="stage-tab is-active" data-stage-focus="center" aria-pressed="true">Gestión</button>
+                <button type="button" class="stage-tab" data-stage-focus="right" aria-pressed="false">Automatización</button>
+              </div>
+            </div>
+
+            <div class="hero-devices" id="hero-devices" data-focus="center">
+              <!-- Left Phone: WhatsApp AI Assistant -->
+              <div class="hero-device-slot hero-device-slot--left" data-slot="left" title="Ver asistente inteligente">
+                <div class="phone-frame" aria-hidden="true">
+                  <div class="phone-screen">
+                    <div class="phone-notch"></div>
+                    <div class="phone-statusbar"><span>9:41</span><span>5G</span></div>
+                    <div class="phone-body">
+                      <div class="ui-head" style="padding-bottom:6px;border-bottom:1px solid #eceae3">
+                        <div class="ui-row__left">
+                          <span class="ui-dot"></span>
+                          <div>
+                            <div class="ui-title">Atención inteligente</div>
+                            <div class="ui-sub">WhatsApp activo</div>
+                          </div>
+                        </div>
+                        <span class="ui-tag">IA</span>
+                      </div>
+                      <div class="ui-chat-wrap" style="margin-top:4px">
+                        <div class="ui-bubble ui-bubble--in">Hola, ¿pueden compartir opciones y disponibilidad?</div>
+                        <div class="ui-bubble ui-bubble--teal">Claro, aquí tienes la información y podemos registrar tu solicitud ahora mismo.</div>
+                        <div class="ui-bubble ui-bubble--out">Solicitud registrada y enviada al equipo ✓</div>
+                      </div>
+                    </div>
+                    <div class="phone-homebar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Center Phone: Business Management App -->
+              <div class="hero-device-slot hero-device-slot--center" data-slot="center" title="Ver sistema de gestión">
+                <div class="phone-frame" aria-hidden="true">
+                  <div class="phone-screen">
+                    <div class="phone-notch"></div>
+                    <div class="phone-statusbar"><span>9:41</span><span>5G</span></div>
+                    <div class="phone-body">
+                      <div class="ui-head">
+                        <div>
+                          <div class="ui-sub">Gestión comercial</div>
+                          <div class="ui-title">Panel del negocio</div>
+                        </div>
+                        <span class="ui-tag ui-tag--lime">Al día</span>
+                      </div>
+                      <div class="ui-card ui-card--dark">
+                        <div class="ui-sub" style="color:#a6abb3">Operación centralizada</div>
+                        <div class="ui-title" style="margin-top:3px;font-size:12px">Productos · Ventas · Clientes</div>
+                        <div class="ui-bar-track" style="background:#2b2f36;margin-top:9px">
+                          <div class="ui-bar-fill" style="width:78%"></div>
+                        </div>
+                      </div>
+                      <div class="ui-grid-2">
+                        <div class="ui-card">
+                          <div class="ui-sub">Catálogo</div>
+                          <div class="ui-title" style="margin-top:2px">Actualizado</div>
+                        </div>
+                        <div class="ui-card">
+                          <div class="ui-sub">Inventario</div>
+                          <div class="ui-title" style="margin-top:2px">En control</div>
+                        </div>
+                      </div>
+                      <div class="ui-row">
+                        <div class="ui-row__left"><span class="ui-dot"></span><span>Registro de ventas</span></div>
+                        <strong>›</strong>
+                      </div>
+                      <div class="ui-row">
+                        <div class="ui-row__left"><span class="ui-dot" style="background:#141517"></span><span>Seguimiento clientes</span></div>
+                        <strong>›</strong>
+                      </div>
+                    </div>
+                    <div class="phone-homebar"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Phone: Process Automation & Bookings -->
+              <div class="hero-device-slot hero-device-slot--right" data-slot="right" title="Ver automatización">
+                <div class="phone-frame" aria-hidden="true">
+                  <div class="phone-screen">
+                    <div class="phone-notch"></div>
+                    <div class="phone-statusbar"><span>9:41</span><span>5G</span></div>
+                    <div class="phone-body">
+                      <div class="ui-head">
+                        <div>
+                          <div class="ui-sub">Flujos conectados</div>
+                          <div class="ui-title">Automatización</div>
+                        </div>
+                        <span class="ui-tag">Activo</span>
+                      </div>
+                      <div class="ui-node"><span class="ui-node__icon">01</span><span>Nueva solicitud recibida</span></div>
+                      <div class="ui-connector"></div>
+                      <div class="ui-node"><span class="ui-node__icon">02</span><span>Datos registrados en panel</span></div>
+                      <div class="ui-connector"></div>
+                      <div class="ui-node"><span class="ui-node__icon">03</span><span>Aviso enviado por WhatsApp</span></div>
+                    </div>
+                    <div class="phone-homebar"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial 3-Panel Brochure Strip (Reference 2 structure) -->
+        <div class="brochure-strip reveal" aria-label="Resumen de enfoque">
+          <div class="brochure-strip__col">
+            <span class="brochure-strip__kicker">01 · Enfoque práctico</span>
+            <strong class="brochure-strip__title">Soluciones pensadas para el uso real</strong>
+            <span class="brochure-strip__desc">Sin jerga técnica innecesaria: herramientas claras para tu operación diaria.</span>
+          </div>
+          <div class="brochure-strip__col">
+            <span class="brochure-strip__kicker">02 · Desarrollo integral</span>
+            <strong class="brochure-strip__title">Software, IA, automatización e integraciones</strong>
+            <span class="brochure-strip__desc">Elegimos la combinación adecuada según lo que tu negocio necesita resolver.</span>
+          </div>
+          <div class="brochure-strip__col">
+            <span class="brochure-strip__kicker">03 · Trato directo</span>
+            <strong class="brochure-strip__title">Asesoría y demostración gratuita por WhatsApp</strong>
+            <span class="brochure-strip__desc">Conversamos sobre tu caso y exploramos juntos la mejor solución.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 02 — SERVICIOS PROFESIONALES
+         ================================================================== -->
+    <section class="section section--bordered" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__num">02</span>
+              <span>Servicios profesionales</span>
+            </p>
+            <h2 class="section-title">Soluciones digitales diseñadas para necesidades reales.</h2>
+          </div>
+          <p class="section-header__note">
+            Mi enfoque no es vender programación ni tecnologías sueltas: es entender lo que necesitas lograr y construir una herramienta digital funcional para hacerlo posible.
+          </p>
+        </div>
+
+        <div class="services-layout reveal">
+          <div class="services-list" id="services-list">
+            <!-- Renderizado dinámicamente desde js/data.js -->
+          </div>
+
+          <aside class="service-preview-sticky" aria-label="Visualización interactiva del servicio seleccionado">
+            <div class="service-preview__head">
+              <span class="service-preview__caption" id="service-preview-caption">Vista ilustrativa · Aplicación móvil y web</span>
+              <span class="pill pill--teal">Ejemplo de producto</span>
+            </div>
+            <div class="service-preview__stage" id="service-preview-stage"></div>
+            <div class="service-preview__footer">
+              <p id="service-preview-note">Experiencia clara para clientes o equipos operativos desde el teléfono.</p>
+              <a class="btn btn--primary btn--sm" id="service-preview-cta" href="https://wa.me/573016865100" target="_blank" rel="noopener noreferrer">
+                Consultar este servicio
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 03 — ¿QUÉ PODEMOS RESOLVER?
+         ================================================================== -->
+    <section class="section section--surface" id="resolver">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__num">03</span>
+              <span>¿Qué podemos resolver?</span>
+            </p>
+            <h2 class="section-title">Cuéntame qué te gustaría hacer más fácil.</h2>
+          </div>
+          <p class="section-header__note">
+            Selecciona cualquiera de estas situaciones cotidianas para ver cómo podemos convertirla en una solución clara y práctica para tu negocio.
+          </p>
+        </div>
+
+        <div class="scenarios-grid reveal">
+          <div class="scenario-list" id="scenario-list" role="region" aria-label="Situaciones reales que podemos resolver">
+            <!-- Renderizado dinámicamente desde js/data.js -->
+          </div>
+
+          <aside class="scenario-spotlight" id="scenario-spotlight" aria-live="polite">
+            <!-- Renderizado dinámicamente desde js/data.js -->
+          </aside>
+        </div>
+
+        <div class="scenario-banner reveal">
+          <div class="scenario-banner__text">
+            <strong>¿Tu necesidad es diferente? Cuéntamela. Podemos explorar una solución.</strong>
+            <span>No importa si ya tienes clara la herramienta o si apenas estás evaluando opciones.</span>
+          </div>
+          <a class="btn btn--lime" data-wa="advisory" href="https://wa.me/573016865100">
+            Contarme mi necesidad
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 04 — PROYECTOS Y SOLUCIONES DESARROLLADAS
+         ================================================================== -->
+    <section class="section section--bordered" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__num">04</span>
+              <span>Proyectos y soluciones desarrolladas</span>
+            </p>
+            <h2 class="section-title">Soluciones construidas que muestran lo que podemos crear juntos.</h2>
+          </div>
+          <p class="section-header__note">
+            Explora las distintas vistas de cada producto. Cada solución puede adaptarse o servir como punto de partida para lo que necesita tu negocio.
+          </p>
+        </div>
+
+        <div class="projects-stack" id="projects-stack">
+          <!-- Renderizado dinámicamente desde js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 05 — MÁS DE 10 AÑOS DE EXPERIENCIA
+         ================================================================== -->
+    <section class="section section--surface" id="experiencia">
+      <div class="container">
+        <div class="experience-spread">
+          <div class="experience-visual reveal">
+            <img src="assets/editorial-studio.jpg" alt="Espacio de trabajo minimalista para diseño y desarrollo de soluciones digitales" loading="lazy">
+            <div class="experience-badge">
+              <div class="experience-badge__num">+10 <span>años</span></div>
+              <div class="experience-badge__sub">Sistemas y desarrollo tecnológico</div>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__num">05</span>
+              <span>Respaldo profesional</span>
+            </p>
+            <h2 class="section-title">Experiencia técnica, enfoque práctico y soluciones funcionales.</h2>
+            <p class="section-lead">
+              Cuento con más de 10 años de experiencia en el área de sistemas y desarrollo tecnológico. Durante este recorrido he trabajado en la construcción de aplicaciones, sistemas y herramientas digitales, evolucionando constantemente con nuevas tecnologías.
+            </p>
+
+            <div class="experience-pillars">
+              <div class="pillar-item">
+                <strong>Criterio técnico</strong>
+                <span>Elegimos soluciones sostenibles, claras y acordes a tu etapa.</span>
+              </div>
+              <div class="pillar-item">
+                <strong>Enfoque en el negocio</strong>
+                <span>Prioridad en simplificar procesos y resolver problemas concretos.</span>
+              </div>
+              <div class="pillar-item">
+                <strong>Acompañamiento directo</strong>
+                <span>Comunicación clara contigo de principio a fin, sin intermediarios.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 06 — ¿CÓMO TRABAJAMOS?
+         ================================================================== -->
+    <section class="section section--bordered" id="proceso">
+      <div class="container">
+        <div class="section-header section-header--stacked reveal">
+          <p class="section-eyebrow">
+            <span class="section-eyebrow__num">06</span>
+            <span>¿Cómo trabajamos?</span>
+          </p>
+          <h2 class="section-title">Un proceso claro en cuatro etapas.</h2>
+        </div>
+
+        <ol class="process-grid reveal">
+          <li class="process-step">
+            <span class="process-step__num">01</span>
+            <h3 class="process-step__title">CONOCEMOS TU NECESIDAD</h3>
+            <p class="process-step__desc">Conversamos sobre lo que quieres conseguir y el problema que necesitas resolver.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">02</span>
+            <h3 class="process-step__title">ANALIZAMOS LAS POSIBILIDADES</h3>
+            <p class="process-step__desc">Evaluamos el proceso y definimos qué tipo de solución puede funcionar mejor.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">03</span>
+            <h3 class="process-step__title">DISEÑAMOS Y DESARROLLAMOS</h3>
+            <p class="process-step__desc">Construimos la herramienta tecnológica de acuerdo con el alcance acordado.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-step__num">04</span>
+            <h3 class="process-step__title">IMPLEMENTAMOS Y ACOMPAÑAMOS</h3>
+            <p class="process-step__desc">Ponemos la solución en funcionamiento, probamos y realizamos los ajustes correspondientes.</p>
+          </li>
+        </ol>
+
+        <div class="process-callout reveal">
+          <p>«No necesitas saber de programación ni tener una solución definida. Solo necesitas contarnos qué quieres lograr».</p>
+          <a class="btn btn--teal btn--sm" data-wa="advisory" href="https://wa.me/573016865100">Iniciar conversación</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 07 — PARA EMPRESAS Y AGENCIAS
+         ================================================================== -->
+    <section class="section section--surface" id="empresas">
+      <div class="container">
+        <div class="collab-grid">
+          <div class="reveal">
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__num">07</span>
+              <span>Para empresas y agencias</span>
+            </p>
+            <h2 class="section-title">También podemos trabajar juntos.</h2>
+            <p class="section-lead">
+              Además de trabajar directamente con negocios y emprendedores, colaboro como aliado técnico con equipos y profesionales que desean ampliar su capacidad de entrega digital.
+            </p>
+            <div class="collab-profiles" aria-label="Perfiles con los que podemos colaborar">
+              <span class="profile-chip">Empresas</span>
+              <span class="profile-chip">Emprendedores</span>
+              <span class="profile-chip">Agencias de marketing</span>
+              <span class="profile-chip">Agencias de publicidad</span>
+              <span class="profile-chip">Estudios creativos</span>
+              <span class="profile-chip">Consultores</span>
+              <span class="profile-chip">Equipos de desarrollo y profesionales independientes</span>
+            </div>
+          </div>
+
+          <div class="agency-card reveal reveal-delay-1">
+            <div>
+              <span class="agency-card__eyebrow">Alianza técnica para agencias</span>
+              <p class="agency-card__text" style="margin-top:12px">
+                «Si tienes clientes que necesitan aplicaciones, sistemas, automatizaciones o integraciones tecnológicas, podemos explorar una colaboración para complementar tus servicios».
+              </p>
+              <p class="agency-card__sub" style="margin-top:14px">
+                Acompañamiento confiable en análisis técnico, desarrollo a medida e integraciones para que tu agencia pueda entregar soluciones completas sin perder foco en su especialidad.
+              </p>
+            </div>
+            <div>
+              <a class="btn btn--primary" data-wa="collab" href="https://wa.me/573016865100">
+                <span>Hablemos de una colaboración</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECCIÓN 08 — CONTACTO Y CONVERSIÓN
+         ================================================================== -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-grid">
+            <div>
+              <p class="section-eyebrow">
+                <span class="section-eyebrow__num">08</span>
+                <span>Contacto directo</span>
+              </p>
+              <h2 class="contact-title">¿Tienes una idea o necesitas resolver algo? Hablemos.</h2>
+              <p class="contact-desc">
+                Cuéntame qué necesitas mejorar, qué proceso te está dando dificultades o qué solución te gustaría desarrollar. Podemos conversar y explorar las posibilidades.
+              </p>
+            </div>
+
+            <div class="contact-channel">
+              <div class="contact-channel__head">
+                <span class="contact-channel__label">Canal principal · WhatsApp</span>
+                <span class="pill pill--dev"><span class="pill__dot"></span>Respuesta directa</span>
+              </div>
+              <div class="contact-channel__number">+57 301 686 5100</div>
+
+              <div class="contact-channel__actions">
+                <a class="btn btn--lime" data-wa="advisory" href="https://wa.me/573016865100">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-3.6-.9-3-1.3-4.9-4.4-5-4.6-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.2.2-.4.4-.2.8.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.2.7-.1l2.1 1c.3.1.5.2.5.4.1.1.1.7-.1 1.4Z"/></svg>
+                  <span>Solicitar asesoría</span>
+                </a>
+                <a class="btn btn--ghost-dark" data-wa="demo" href="https://wa.me/573016865100">
+                  <span>Quiero una demostración</span>
+                </a>
+              </div>
+
+              <p class="contact-footnote">
+                La demostración consiste en una reunión gratuita para conocer tu necesidad, mostrarte soluciones relacionadas y evaluar una posible propuesta de trabajo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div>
+            <span class="site-footer__brand">Jesús Viloria · Soluciones Digitales</span>
+            <span> — © <span id="current-year"></span></span>
+          </div>
+          <div>
+            <span>WhatsApp directo: </span>
+            <a data-wa="advisory" href="https://wa.me/573016865100" style="text-decoration:underline;text-underline-offset:3px">+57 301 686 5100</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Lightbox Gallery Modal -->
+  <div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true">
+    <div class="lightbox__panel">
+      <div class="lightbox__header">
+        <div>
+          <h3 id="lb-title" style="font-size:22px;font-weight:800;letter-spacing:-0.02em"></h3>
+          <p id="lb-subtitle" style="font-size:14px;color:var(--ink-muted);margin-top:3px"></p>
+        </div>
+        <button type="button" class="lightbox__close" id="lb-close" aria-label="Cerrar visor">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox__tabs" id="lb-tabs"></div>
+      <div class="lightbox__stage" id="lb-stage"></div>
+
+      <div class="lightbox__footer">
+        <p id="lb-caption" style="font-size:13.5px;color:var(--ink-secondary)"></p>
+        <a class="btn btn--primary btn--sm" data-wa="demo" href="https://wa.me/573016865100">
+          Solicitar demostración gratuita
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Accessible WhatsApp CTA -->
+  <a class="wa-float" data-wa="advisory" href="https://wa.me/573016865100" aria-label="Escribir a Jesús Viloria por WhatsApp">
+    <span class="wa-float__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-3.6-.9-3-1.3-4.9-4.4-5-4.6-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .5-.1.7.5l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.2.2-.4.4-.2.8.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.5-.2.7-.1l2.1 1c.3.1.5.2.5.4.1.1.1.7-.1 1.4Z"/></svg>
+    </span>
+    <span class="wa-float__label">
+      <strong>Hablemos por WhatsApp</strong>
+      <small>Asesoría · +57 301 686 5100</small>
+    </span>
+  </a>
+
+  <!-- Modular Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/mockups.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
